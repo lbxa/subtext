@@ -1,0 +1,17 @@
+{
+  "name": "@subtext/website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/main.tsx --target browser --format iife --minify --outfile dist/website.js && cp index.html style.css favicon.svg figures/*.svg figures/*.json dist/",
+    "dev": "bun run build && python3 -m http.server 3000 --bind 127.0.0.1 --directory dist"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0"
+  }
+}

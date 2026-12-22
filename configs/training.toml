@@ -1,0 +1,4 @@
+seed = 42
+window_sizes = [256, 512]  # Separate experiments, measured in tokenizer tokens.
+overlap = 64              # Tokens shared by consecutive windows.
+crossing_policy = "mask"  # Exclude tokens crossing an annotation boundary from loss.

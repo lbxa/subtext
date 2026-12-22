@@ -1,0 +1,2228 @@
+{
+  "ai": 977,
+  "freeze_sha256": "825b71755b24a761699d4039f87d768bdd9452ef0970c2e0fb45bc165590fe7a",
+  "human": 10000,
+  "ids_sha256": "c4ebd136d866c322cdcbbf28d6ee9ef23eed79adf780047abebfb47448973aad",
+  "models": {
+    "baseline": {
+      "auroc": 0.9349232343909928,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 3,
+          "fnr": null,
+          "fpr": 0.0035671819262782403,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 11,
+          "false_positive": 0,
+          "fnr": 0.22,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 37,
+          "false_positive": 0,
+          "fnr": 0.74,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 38,
+          "false_positive": 0,
+          "fnr": 0.76,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 36,
+          "false_positive": 0,
+          "fnr": 0.72,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011363636363636363,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 47,
+          "false_positive": 0,
+          "fnr": 0.235,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 102,
+          "false_positive": 0,
+          "fnr": 0.51,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 104,
+          "false_positive": 0,
+          "fnr": 0.5810055865921788,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 133,
+          "false_positive": 0,
+          "fnr": 0.6717171717171717,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 14,
+          "fnr": null,
+          "fpr": 0.016203703703703703,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 3,
+          "fnr": null,
+          "fpr": 0.0034403669724770644,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 2,
+          "fnr": null,
+          "fpr": 0.0023752969121140144,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008673026886383347,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011655011655011655,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 23,
+          "fnr": null,
+          "fpr": 0.02,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 23,
+          "fnr": null,
+          "fpr": 0.02064631956912029,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 426,
+          "false_positive": 51,
+          "fnr": 0.5182481751824818,
+          "fpr": 0.006543494996150885,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 82,
+          "false_positive": 20,
+          "fnr": 0.5290322580645161,
+          "fpr": 0.009066183136899365,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9349232343909928,
+        "f1": 0.6183256427158866,
+        "false_negative": 508,
+        "false_positive": 71,
+        "fnr": 0.5199590583418628,
+        "fpr": 0.0071,
+        "fpr_ci95": [
+          0.005633116021239761,
+          0.008945429572573226
+        ],
+        "precision": 0.8685185185185185,
+        "recall": 0.48004094165813715,
+        "recall_ci95": [
+          0.4488530081312247,
+          0.5113852142142182
+        ],
+        "true_negative": 9929,
+        "true_positive": 469
+      },
+      "f1": 0.6183256427158866,
+      "false_negative": 508,
+      "false_positive": 71,
+      "fnr": 0.5199590583418628,
+      "fpr": 0.0071,
+      "fpr_ci95": [
+        0.005633116021239761,
+        0.008945429572573226
+      ],
+      "precision": 0.8685185185185185,
+      "recall": 0.48004094165813715,
+      "recall_ci95": [
+        0.4488530081312247,
+        0.5113852142142182
+      ],
+      "recall_with_minimum": 0.48004094165813715,
+      "true_negative": 9929,
+      "true_positive": 469,
+      "upper_95": 0.008620603694364954
+    },
+    "boxer": {
+      "auroc": 0.9994276867963152,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 1,
+          "false_positive": 0,
+          "fnr": 0.02,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 5,
+          "false_positive": 0,
+          "fnr": 0.1,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.06,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.04,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": 0.0,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 4,
+          "false_positive": 0,
+          "fnr": 0.02,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 1,
+          "false_positive": 0,
+          "fnr": 0.00558659217877095,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": 0.0,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011574074074074073,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011876484560570072,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008695652173913044,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008976660682226212,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 14,
+          "false_positive": 2,
+          "fnr": 0.0170316301703163,
+          "fpr": 0.00025660764690787786,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 2,
+          "false_positive": 2,
+          "fnr": 0.012903225806451613,
+          "fpr": 0.0009066183136899365,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9994276867963152,
+        "f1": 0.9897013388259527,
+        "false_negative": 16,
+        "false_positive": 4,
+        "fnr": 0.016376663254861822,
+        "fpr": 0.0004,
+        "fpr_ci95": [
+          0.00015556283662307487,
+          0.001028128335356979
+        ],
+        "precision": 0.9958549222797928,
+        "recall": 0.9836233367451381,
+        "recall_ci95": [
+          0.973563670646814,
+          0.989894787905919
+        ],
+        "true_negative": 9996,
+        "true_positive": 961
+      },
+      "f1": 0.9897013388259527,
+      "false_negative": 16,
+      "false_positive": 4,
+      "fnr": 0.016376663254861822,
+      "fpr": 0.0004,
+      "fpr_ci95": [
+        0.00015556283662307487,
+        0.001028128335356979
+      ],
+      "precision": 0.9958549222797928,
+      "recall": 0.9836233367451381,
+      "recall_ci95": [
+        0.973563670646814,
+        0.989894787905919
+      ],
+      "recall_with_minimum": 0.9836233367451381,
+      "true_negative": 9996,
+      "true_positive": 961,
+      "upper_95": 0.0008906741630280942
+    },
+    "boxer_default": {
+      "auroc": 0.9994276867963152,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 1,
+          "false_positive": 0,
+          "fnr": 0.02,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 4,
+          "false_positive": 0,
+          "fnr": 0.08,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.06,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 1,
+          "false_positive": 0,
+          "fnr": 0.02,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": 0.0,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.015,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 1,
+          "false_positive": 0,
+          "fnr": 0.00558659217877095,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": 0.0,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011574074074074073,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011876484560570072,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008673026886383347,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 3,
+          "fnr": null,
+          "fpr": 0.0026086956521739132,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 2,
+          "fnr": null,
+          "fpr": 0.0017953321364452424,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 12,
+          "false_positive": 5,
+          "fnr": 0.014598540145985401,
+          "fpr": 0.0006415191172696946,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 1,
+          "false_positive": 3,
+          "fnr": 0.0064516129032258064,
+          "fpr": 0.0013599274705349048,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9994276867963152,
+        "f1": 0.9892252437147255,
+        "false_negative": 13,
+        "false_positive": 8,
+        "fnr": 0.01330603889457523,
+        "fpr": 0.0008,
+        "fpr_ci95": [
+          0.0004054337198968801,
+          0.0015779502533866327
+        ],
+        "precision": 0.9917695473251029,
+        "recall": 0.9866939611054247,
+        "recall_ci95": [
+          0.9773680609108114,
+          0.9922075942041613
+        ],
+        "true_negative": 9992,
+        "true_positive": 964
+      },
+      "f1": 0.9892252437147255,
+      "false_negative": 13,
+      "false_positive": 8,
+      "fnr": 0.01330603889457523,
+      "fpr": 0.0008,
+      "fpr_ci95": [
+        0.0004054337198968801,
+        0.0015779502533866327
+      ],
+      "precision": 0.9917695473251029,
+      "recall": 0.9866939611054247,
+      "recall_ci95": [
+        0.9773680609108114,
+        0.9922075942041613
+      ],
+      "recall_with_minimum": 0.9866939611054247,
+      "true_negative": 9992,
+      "true_positive": 964,
+      "upper_95": 0.0014192177113306575
+    },
+    "boxer_strict": {
+      "auroc": 0.9994276867963152,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.04,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 10,
+          "false_positive": 0,
+          "fnr": 0.2,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 5,
+          "false_positive": 0,
+          "fnr": 0.1,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.06,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 4,
+          "false_positive": 0,
+          "fnr": 0.02,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 5,
+          "false_positive": 0,
+          "fnr": 0.025,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.01675977653631285,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.010101010101010102,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 26,
+          "false_positive": 0,
+          "fnr": 0.031630170316301706,
+          "fpr": 0.0,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 8,
+          "false_positive": 0,
+          "fnr": 0.05161290322580645,
+          "fpr": 0.0,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9994276867963152,
+        "f1": 0.9822916666666667,
+        "false_negative": 34,
+        "false_positive": 0,
+        "fnr": 0.03480040941658137,
+        "fpr": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.00038399837067659546
+        ],
+        "precision": 1.0,
+        "recall": 0.9651995905834186,
+        "recall_ci95": [
+          0.9517642022049156,
+          0.97499107697438
+        ],
+        "true_negative": 10000,
+        "true_positive": 943
+      },
+      "f1": 0.9822916666666667,
+      "false_negative": 34,
+      "false_positive": 0,
+      "fnr": 0.03480040941658137,
+      "fpr": 0.0,
+      "fpr_ci95": [
+        0.0,
+        0.00038399837067659546
+      ],
+      "precision": 1.0,
+      "recall": 0.9651995905834186,
+      "recall_ci95": [
+        0.9517642022049156,
+        0.97499107697438
+      ],
+      "recall_with_minimum": 0.9651995905834186,
+      "true_negative": 10000,
+      "true_positive": 943,
+      "upper_95": 0.0002704811655548488
+    },
+    "compact_blend": {
+      "auroc": 0.9926031729785056,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 5,
+          "false_positive": 0,
+          "fnr": 0.1,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 24,
+          "false_positive": 0,
+          "fnr": 0.48,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 21,
+          "false_positive": 0,
+          "fnr": 0.42,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 15,
+          "false_positive": 0,
+          "fnr": 0.3,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 15,
+          "false_positive": 0,
+          "fnr": 0.075,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 29,
+          "false_positive": 0,
+          "fnr": 0.145,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 18,
+          "false_positive": 0,
+          "fnr": 0.1005586592178771,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 23,
+          "false_positive": 0,
+          "fnr": 0.11616161616161616,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 4,
+          "fnr": null,
+          "fpr": 0.004629629629629629,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 4,
+          "fnr": null,
+          "fpr": 0.0034782608695652175,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 3,
+          "fnr": null,
+          "fpr": 0.0026929982046678637,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 123,
+          "false_positive": 6,
+          "fnr": 0.14963503649635038,
+          "fpr": 0.0007698229407236335,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 27,
+          "false_positive": 5,
+          "fnr": 0.17419354838709677,
+          "fpr": 0.0022665457842248413,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9926031729785056,
+        "f1": 0.9112947658402204,
+        "false_negative": 150,
+        "false_positive": 11,
+        "fnr": 0.1535312180143296,
+        "fpr": 0.0011,
+        "fpr_ci95": [
+          0.0006143506542303221,
+          0.0019688029200307846
+        ],
+        "precision": 0.986873508353222,
+        "recall": 0.8464687819856704,
+        "recall_ci95": [
+          0.8225103721234206,
+          0.8677133066492781
+        ],
+        "true_negative": 9989,
+        "true_positive": 827
+      },
+      "f1": 0.9112947658402204,
+      "false_negative": 150,
+      "false_positive": 11,
+      "fnr": 0.1535312180143296,
+      "fpr": 0.0011,
+      "fpr_ci95": [
+        0.0006143506542303221,
+        0.0019688029200307846
+      ],
+      "precision": 0.986873508353222,
+      "recall": 0.8464687819856704,
+      "recall_ci95": [
+        0.8225103721234206,
+        0.8677133066492781
+      ],
+      "recall_with_minimum": 0.8464687819856704,
+      "true_negative": 9989,
+      "true_positive": 827,
+      "upper_95": 0.0017965582487906794
+    },
+    "matched": {
+      "auroc": 0.9963439099283521,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008896797153024911,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 3,
+          "fnr": null,
+          "fpr": 0.0035671819262782403,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.04,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 10,
+          "false_positive": 0,
+          "fnr": 0.2,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 6,
+          "false_positive": 0,
+          "fnr": 0.12,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 6,
+          "false_positive": 0,
+          "fnr": 0.12,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 3,
+          "fnr": null,
+          "fpr": 0.003409090909090909,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 8,
+          "false_positive": 0,
+          "fnr": 0.04,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 16,
+          "false_positive": 0,
+          "fnr": 0.08,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.0111731843575419,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.010101010101010102,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 7,
+          "fnr": null,
+          "fpr": 0.008101851851851851,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 4,
+          "fnr": null,
+          "fpr": 0.0045871559633027525,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 2,
+          "fnr": null,
+          "fpr": 0.0023752969121140144,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 6,
+          "fnr": null,
+          "fpr": 0.005203816131830009,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011655011655011655,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 5,
+          "fnr": null,
+          "fpr": 0.004347826086956522,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 14,
+          "fnr": null,
+          "fpr": 0.012567324955116697,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 44,
+          "false_positive": 26,
+          "fnr": 0.0535279805352798,
+          "fpr": 0.0033358994098024123,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 8,
+          "false_positive": 20,
+          "fnr": 0.05161290322580645,
+          "fpr": 0.009066183136899365,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9963439099283521,
+        "f1": 0.9496919917864476,
+        "false_negative": 52,
+        "false_positive": 46,
+        "fnr": 0.05322415557830092,
+        "fpr": 0.0046,
+        "fpr_ci95": [
+          0.0034506598701977897,
+          0.0061298057154685805
+        ],
+        "precision": 0.952626158599382,
+        "recall": 0.946775844421699,
+        "recall_ci95": [
+          0.9308691033394705,
+          0.9591829964663877
+        ],
+        "true_negative": 9954,
+        "true_positive": 925
+      },
+      "f1": 0.9496919917864476,
+      "false_negative": 52,
+      "false_positive": 46,
+      "fnr": 0.05322415557830092,
+      "fpr": 0.0046,
+      "fpr_ci95": [
+        0.0034506598701977897,
+        0.0061298057154685805
+      ],
+      "precision": 0.952626158599382,
+      "recall": 0.946775844421699,
+      "recall_ci95": [
+        0.9308691033394705,
+        0.9591829964663877
+      ],
+      "recall_with_minimum": 0.946775844421699,
+      "true_negative": 9954,
+      "true_positive": 925,
+      "upper_95": 0.005854908947231732
+    },
+    "matched_strict": {
+      "auroc": 0.9963439099283521,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011890606420927466,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.06,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 15,
+          "false_positive": 0,
+          "fnr": 0.3,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 13,
+          "false_positive": 0,
+          "fnr": 0.26,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 7,
+          "false_positive": 0,
+          "fnr": 0.14,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 13,
+          "false_positive": 0,
+          "fnr": 0.065,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 29,
+          "false_positive": 0,
+          "fnr": 0.145,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 5,
+          "false_positive": 0,
+          "fnr": 0.027932960893854747,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 6,
+          "false_positive": 0,
+          "fnr": 0.030303030303030304,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 2,
+          "fnr": null,
+          "fpr": 0.0023148148148148147,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008673026886383347,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008695652173913044,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 4,
+          "fnr": null,
+          "fpr": 0.003590664272890485,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 71,
+          "false_positive": 5,
+          "fnr": 0.08637469586374696,
+          "fpr": 0.0006415191172696946,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 20,
+          "false_positive": 4,
+          "fnr": 0.12903225806451613,
+          "fpr": 0.001813236627379873,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9963439099283521,
+        "f1": 0.9465811965811965,
+        "false_negative": 91,
+        "false_positive": 9,
+        "fnr": 0.0931422722620266,
+        "fpr": 0.0009,
+        "fpr_ci95": [
+          0.00047357706058500585,
+          0.0017097301130243713
+        ],
+        "precision": 0.9899441340782122,
+        "recall": 0.9068577277379734,
+        "recall_ci95": [
+          0.8870063233088801,
+          0.9235222211878636
+        ],
+        "true_negative": 9991,
+        "true_positive": 886
+      },
+      "f1": 0.9465811965811965,
+      "false_negative": 91,
+      "false_positive": 9,
+      "fnr": 0.0931422722620266,
+      "fpr": 0.0009,
+      "fpr_ci95": [
+        0.00047357706058500585,
+        0.0017097301130243713
+      ],
+      "precision": 0.9899441340782122,
+      "recall": 0.9068577277379734,
+      "recall_ci95": [
+        0.8870063233088801,
+        0.9235222211878636
+      ],
+      "recall_with_minimum": 0.9068577277379734,
+      "true_negative": 9991,
+      "true_positive": 886,
+      "upper_95": 0.0015463074172667008
+    },
+    "reference_baseline": {
+      "auroc": 0.9960724667349028,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.04,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 16,
+          "false_positive": 0,
+          "fnr": 0.32,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 13,
+          "false_positive": 0,
+          "fnr": 0.26,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 11,
+          "false_positive": 0,
+          "fnr": 0.22,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 4,
+          "false_positive": 0,
+          "fnr": 0.02,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 10,
+          "false_positive": 0,
+          "fnr": 0.05,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 11,
+          "false_positive": 0,
+          "fnr": 0.061452513966480445,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 27,
+          "false_positive": 0,
+          "fnr": 0.13636363636363635,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 2,
+          "fnr": null,
+          "fpr": 0.0023148148148148147,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 83,
+          "false_positive": 0,
+          "fnr": 0.10097323600973236,
+          "fpr": 0.0,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 11,
+          "false_positive": 2,
+          "fnr": 0.07096774193548387,
+          "fpr": 0.0009066183136899365,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9960724667349028,
+        "f1": 0.9484425349087003,
+        "false_negative": 94,
+        "false_positive": 2,
+        "fnr": 0.09621289662231321,
+        "fpr": 0.0002,
+        "fpr_ci95": [
+          5.484892732085782e-05,
+          0.000728995844007467
+        ],
+        "precision": 0.9977401129943503,
+        "recall": 0.9037871033776868,
+        "recall_ci95": [
+          0.8836837033114311,
+          0.920727644623073
+        ],
+        "true_negative": 9998,
+        "true_positive": 883
+      },
+      "f1": 0.9484425349087003,
+      "false_negative": 94,
+      "false_positive": 2,
+      "fnr": 0.09621289662231321,
+      "fpr": 0.0002,
+      "fpr_ci95": [
+        5.484892732085782e-05,
+        0.000728995844007467
+      ],
+      "precision": 0.9977401129943503,
+      "recall": 0.9037871033776868,
+      "recall_ci95": [
+        0.8836837033114311,
+        0.920727644623073
+      ],
+      "recall_with_minimum": 0.9037871033776868,
+      "true_negative": 9998,
+      "true_positive": 883,
+      "upper_95": 0.0006041861148127246
+    },
+    "reference_both": {
+      "auroc": 0.9973559877175026,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.06,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 13,
+          "false_positive": 0,
+          "fnr": 0.26,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 10,
+          "false_positive": 0,
+          "fnr": 0.2,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 4,
+          "false_positive": 0,
+          "fnr": 0.08,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.015,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 8,
+          "false_positive": 0,
+          "fnr": 0.04,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.0111731843575419,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.015151515151515152,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0011574074074074073,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 1,
+          "fnr": null,
+          "fpr": 0.0008976660682226212,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 39,
+          "false_positive": 1,
+          "fnr": 0.04744525547445255,
+          "fpr": 0.00012830382345393893,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 7,
+          "false_positive": 1,
+          "fnr": 0.04516129032258064,
+          "fpr": 0.00045330915684496827,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9973559877175026,
+        "f1": 0.974869109947644,
+        "false_negative": 46,
+        "false_positive": 2,
+        "fnr": 0.04708290685772774,
+        "fpr": 0.0002,
+        "fpr_ci95": [
+          5.484892732085782e-05,
+          0.000728995844007467
+        ],
+        "precision": 0.9978563772775991,
+        "recall": 0.9529170931422722,
+        "recall_ci95": [
+          0.9377692294848198,
+          0.9645172634455176
+        ],
+        "true_negative": 9998,
+        "true_positive": 931
+      },
+      "f1": 0.974869109947644,
+      "false_negative": 46,
+      "false_positive": 2,
+      "fnr": 0.04708290685772774,
+      "fpr": 0.0002,
+      "fpr_ci95": [
+        5.484892732085782e-05,
+        0.000728995844007467
+      ],
+      "precision": 0.9978563772775991,
+      "recall": 0.9529170931422722,
+      "recall_ci95": [
+        0.9377692294848198,
+        0.9645172634455176
+      ],
+      "recall_with_minimum": 0.9529170931422722,
+      "true_negative": 9998,
+      "true_positive": 931,
+      "upper_95": 0.0006041861148127246
+    },
+    "reference_matched": {
+      "auroc": 0.9988453428863869,
+      "by_domain": {
+        "academic_body": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1124
+        },
+        "books": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 841
+        },
+        "continuation/elorian-labs/glimpse-1.0": {
+          "ai": 50,
+          "false_negative": 3,
+          "false_positive": 0,
+          "fnr": 0.06,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 50,
+          "false_negative": 6,
+          "false_positive": 0,
+          "fnr": 0.12,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/stepfun-ai/Step-5": {
+          "ai": 50,
+          "false_negative": 4,
+          "false_positive": 0,
+          "fnr": 0.08,
+          "fpr": null,
+          "human": 0
+        },
+        "continuation/tencent/Hy4": {
+          "ai": 50,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.04,
+          "fpr": null,
+          "human": 0
+        },
+        "creative": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 880
+        },
+        "esl": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 48
+        },
+        "fresh/elorian-labs/glimpse-1.0": {
+          "ai": 200,
+          "false_negative": 2,
+          "false_positive": 0,
+          "fnr": 0.01,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/moonshotai/Kimi-K3.1-Pro": {
+          "ai": 200,
+          "false_negative": 5,
+          "false_positive": 0,
+          "fnr": 0.025,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/stepfun-ai/Step-5": {
+          "ai": 179,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": 0.0,
+          "fpr": null,
+          "human": 0
+        },
+        "fresh/tencent/Hy4": {
+          "ai": 198,
+          "false_negative": 1,
+          "false_positive": 0,
+          "fnr": 0.005050505050505051,
+          "fpr": null,
+          "human": 0
+        },
+        "news": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 864
+        },
+        "qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 872
+        },
+        "reviews": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 842
+        },
+        "scientific": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1153
+        },
+        "student": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 254
+        },
+        "tech_qa": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 858
+        },
+        "web_prose": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1150
+        },
+        "wikipedia": {
+          "ai": 0,
+          "false_negative": 0,
+          "false_positive": 0,
+          "fnr": null,
+          "fpr": 0.0,
+          "human": 1114
+        }
+      },
+      "by_words": {
+        "150+": {
+          "ai": 822,
+          "false_negative": 19,
+          "false_positive": 0,
+          "fnr": 0.023114355231143552,
+          "fpr": 0.0,
+          "human": 7794
+        },
+        "50\u2013149": {
+          "ai": 155,
+          "false_negative": 4,
+          "false_positive": 0,
+          "fnr": 0.025806451612903226,
+          "fpr": 0.0,
+          "human": 2206
+        }
+      },
+      "eligible": {
+        "auroc": 0.9988453428863869,
+        "f1": 0.988089073019161,
+        "false_negative": 23,
+        "false_positive": 0,
+        "fnr": 0.02354145342886387,
+        "fpr": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.00038399837067659546
+        ],
+        "precision": 1.0,
+        "recall": 0.9764585465711362,
+        "recall_ci95": [
+          0.9649223629507503,
+          0.9842626369567573
+        ],
+        "true_negative": 10000,
+        "true_positive": 954
+      },
+      "f1": 0.988089073019161,
+      "false_negative": 23,
+      "false_positive": 0,
+      "fnr": 0.02354145342886387,
+      "fpr": 0.0,
+      "fpr_ci95": [
+        0.0,
+        0.00038399837067659546
+      ],
+      "precision": 1.0,
+      "recall": 0.9764585465711362,
+      "recall_ci95": [
+        0.9649223629507503,
+        0.9842626369567573
+      ],
+      "recall_with_minimum": 0.9764585465711362,
+      "true_negative": 10000,
+      "true_positive": 954,
+      "upper_95": 0.0002704811655548488
+    }
+  }
+}

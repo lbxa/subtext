@@ -1,0 +1,12 @@
+[project]
+name = "subtext-pipeline"
+version = "0.1.0"
+requires-python = ">=3.14,<3.15"
+dependencies = ["polars>=2.2,<3", "subtext-contracts"]
+
+[tool.uv.sources]
+subtext-contracts = { workspace = true }
+
+[build-system]
+requires = ["uv_build==0.14.0"]
+build-backend = "uv_build"

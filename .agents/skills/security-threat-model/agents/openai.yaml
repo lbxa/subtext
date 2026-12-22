@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Threat Model"
+  short_description: "Threat-model O components and data flows"
+  default_prompt: "Use $security-threat-model to create an evidence-backed O threat model with prioritized abuse paths and mitigations."

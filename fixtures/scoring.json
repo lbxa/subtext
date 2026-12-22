@@ -1,0 +1,48 @@
+{
+  "truth": [
+    {
+      "document_id": "human-clear",
+      "labels": ["human", "human"]
+    },
+    {
+      "document_id": "mixed",
+      "labels": ["human", "ai_generated", "ai_generated", "ai_generated"]
+    },
+    {
+      "document_id": "masked",
+      "labels": ["unknown", "ai_assisted"]
+    },
+    {
+      "document_id": "human-flagged",
+      "labels": ["human", "human", "human"]
+    }
+  ],
+  "predictions": [
+    {
+      "document_id": "mixed",
+      "labels": ["ai_generated", "human", "ai_generated", "ai_generated"]
+    },
+    {
+      "document_id": "human-flagged",
+      "labels": ["human", "ai_generated", "human"]
+    },
+    {
+      "document_id": "human-clear",
+      "labels": ["human", "human"]
+    },
+    {
+      "document_id": "masked",
+      "labels": ["ai_generated", "ai_generated"]
+    }
+  ],
+  "expected": {
+    "true_positive": 2,
+    "false_positive": 2,
+    "true_negative": 4,
+    "false_negative": 1,
+    "unknown": 1,
+    "ai_assisted": 1,
+    "human_documents": 2,
+    "flagged_human_documents": 1
+  }
+}

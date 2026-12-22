@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capture Tacit Knowledge"
+  short_description: "Record durable O repository decisions"
+  default_prompt: "Use $capture-tacit-knowledge to preserve only the durable, non-obvious decisions from this O repository work."

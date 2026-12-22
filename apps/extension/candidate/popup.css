@@ -1,0 +1,68 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --muted: #c2c2c5;
+}
+* { box-sizing: border-box; }
+body { width: 20rem; margin: 0; padding: 1.5rem; background: #202123; color: #fff; }
+header, header span { display: flex; align-items: center; }
+header { justify-content: space-between; }
+header strong { font-size: 1.375rem; letter-spacing: -.055em; }
+header span { gap: .35rem; font-size: .8125rem; color: var(--muted); }
+header svg { width: 1rem; }
+#power {
+  display: grid;
+  place-items: center;
+  margin: 2.25rem auto 1.35rem;
+  padding: 0;
+  border-radius: 50%;
+  border: 0;
+  width: 7.25rem;
+  aspect-ratio: 1;
+  cursor: pointer;
+  color: #f5f5f5;
+  background: #434448;
+  box-shadow: 0 0 0 .375rem #202123, 0 0 0 calc(.375rem + 1px) #57575a;
+  outline-offset: .6rem;
+}
+#power svg { width: 47%; }
+#power[aria-checked="true"] {
+  color: #1d2810;
+  background: #cefa83;
+  box-shadow: 0 0 0 .375rem #202123, 0 0 0 calc(.375rem + 1px) #849764;
+}
+#power:hover { filter: brightness(1.08); }
+#power:active { transform: scale(.97); }
+.status { font-weight: 550; text-align: center; min-height: 1.5rem; }
+fieldset {
+  display: grid;
+  position: relative;
+  grid-template-columns: repeat(3, 1fr);
+  background: #141516;
+  padding: .25rem;
+  border: 0;
+  border-radius: .875rem;
+  margin: 3.5rem 0 0;
+}
+legend { position: absolute; top: -1.8rem; left: 0; }
+legend, footer { font-size: .8125rem; color: var(--muted); }
+label span {
+  display: block;
+  border-radius: .625rem;
+  font-size: .875rem;
+  font-weight: 550;
+  text-align: center;
+  padding: .7rem 0;
+  border: 1px solid transparent;
+}
+small { display: block; color: var(--muted); font-size: .71875rem; font-weight: 400; }
+input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+:checked + span { background: #3c3d41; border-color: #8a8b90; }
+:disabled + span { color: var(--muted); }
+input:focus-visible + span, button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+footer { margin-top: 1.25rem; }
+footer p { margin: .375rem 0 0; }
+u { text-decoration: dotted underline 2px; }
+@media (forced-colors: active) {
+  #power, :checked + span { border: 2px solid ButtonText; }
+}

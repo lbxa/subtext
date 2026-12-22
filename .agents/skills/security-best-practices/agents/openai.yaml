@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Best Practices"
+  short_description: "Review O security with repository evidence"
+  default_prompt: "Use $security-best-practices to review the requested O surface and prioritize evidence-backed security fixes."

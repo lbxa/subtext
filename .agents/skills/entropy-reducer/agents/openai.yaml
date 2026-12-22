@@ -1,0 +1,4 @@
+interface:
+  display_name: "Entropy Reducer"
+  short_description: "Reduce entropy in the current O diff"
+  default_prompt: "Use $entropy-reducer to inspect the current O diff and make only small safe cleanup fixes caused by this work."

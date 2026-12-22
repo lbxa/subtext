@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Subtext layout diagnostic",
+  "version": "0.1.0",
+  "description": "Highlights selected text and counts its layout rectangles. No detector is installed.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Subtext layout diagnostic — select text, then click to measure it"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "subtext",
+  "private": true,
+  "packageManager": "bun@1.5.0",
+  "workspaces": ["apps/extension", "apps/website"],
+  "scripts": {
+    "typecheck": "bun check -p apps/extension && bun check -p apps/website",
+    "test": "bun test ./apps/extension/tests",
+    "build": "bun run --filter @subtext/extension build",
+    "build:website": "bun run --filter @subtext/website build",
+    "website": "bun run --filter @subtext/website dev",
+    "plots": "MPLCONFIGDIR=$PWD/scratch/matplotlib MPLBACKEND=Agg XDG_CACHE_HOME=$PWD/scratch/cache uv run --locked --all-packages --group research python scripts/plot_benchmarks.py",
+    "build:candidate": "bun run --filter @subtext/extension build:candidate",
+    "test:candidate": "bun run --filter @subtext/extension test:candidate",
+    "design": "bun run --filter @subtext/extension design",
+    "test:design": "bun run --filter @subtext/extension test:design",
+    "bench:overlays": "cd apps/extension && bun run bench:overlays",
+    "browser:install": "bun run --filter @subtext/extension browser:install",
+    "test:browser": "bun run --filter @subtext/extension test:browser"
+  }
+}

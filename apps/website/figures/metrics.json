@@ -1,0 +1,272 @@
+{
+  "subtext": {
+    "unit": "whole document",
+    "threshold": 1.6120852245860264,
+    "documents": 7015,
+    "topics": 2687,
+    "binary": {
+      "true_positive": 1080,
+      "true_negative": 2550,
+      "false_positive": 54,
+      "false_negative": 666,
+      "fpr": 0.020737327188940093,
+      "fnr": 0.38144329896907214,
+      "recall": 0.6185567010309279,
+      "precision": 0.9523809523809523,
+      "f1": 0.75,
+      "auroc": 0.9373697923539959,
+      "fpr_ci95": [
+        0.015928604144081326,
+        0.026957997893172332
+      ],
+      "recall_ci95": [
+        0.595535926566579,
+        0.6410569361256876
+      ]
+    },
+    "false_discovery_rate": 0.04761904761904767,
+    "mixed": {
+      "documents": 2665,
+      "flagged": 352
+    },
+    "by_domain": {
+      "article": {
+        "human": 341,
+        "ai": 203,
+        "false_positive": 10,
+        "false_negative": 63,
+        "fpr": 0.02932551319648094,
+        "fnr": 0.3103448275862069
+      },
+      "factual": {
+        "human": 335,
+        "ai": 185,
+        "false_positive": 17,
+        "false_negative": 55,
+        "fpr": 0.050746268656716415,
+        "fnr": 0.2972972972972973
+      },
+      "news": {
+        "human": 343,
+        "ai": 147,
+        "false_positive": 6,
+        "false_negative": 72,
+        "fpr": 0.01749271137026239,
+        "fnr": 0.4897959183673469
+      },
+      "paper_abstract": {
+        "human": 283,
+        "ai": 250,
+        "false_positive": 4,
+        "false_negative": 80,
+        "fpr": 0.014134275618374558,
+        "fnr": 0.32
+      },
+      "poetry": {
+        "human": 288,
+        "ai": 135,
+        "false_positive": 8,
+        "false_negative": 36,
+        "fpr": 0.027777777777777776,
+        "fnr": 0.26666666666666666
+      },
+      "question": {
+        "human": 308,
+        "ai": 220,
+        "false_positive": 3,
+        "false_negative": 97,
+        "fpr": 0.00974025974025974,
+        "fnr": 0.4409090909090909
+      },
+      "review": {
+        "human": 216,
+        "ai": 239,
+        "false_positive": 1,
+        "false_negative": 112,
+        "fpr": 0.004629629629629629,
+        "fnr": 0.4686192468619247
+      },
+      "short_form": {
+        "human": 170,
+        "ai": 176,
+        "false_positive": 2,
+        "false_negative": 71,
+        "fpr": 0.011764705882352941,
+        "fnr": 0.4034090909090909
+      },
+      "story": {
+        "human": 320,
+        "ai": 191,
+        "false_positive": 3,
+        "false_negative": 80,
+        "fpr": 0.009375,
+        "fnr": 0.418848167539267
+      }
+    },
+    "by_words": {
+      "150+": {
+        "human": 1303,
+        "ai": 796,
+        "false_positive": 18,
+        "false_negative": 213,
+        "fpr": 0.013814274750575594,
+        "fnr": 0.2675879396984925
+      },
+      "50\u2013149": {
+        "human": 600,
+        "ai": 579,
+        "false_positive": 8,
+        "false_negative": 224,
+        "fpr": 0.013333333333333334,
+        "fnr": 0.38687392055267705
+      },
+      "<50": {
+        "human": 701,
+        "ai": 371,
+        "false_positive": 28,
+        "false_negative": 229,
+        "fpr": 0.039942938659058486,
+        "fnr": 0.6172506738544474
+      }
+    },
+    "model_bytes": 6188761
+  },
+  "gpttrace": {
+    "unit": "whole document",
+    "threshold": 0.0,
+    "documents": 7015,
+    "topics": 2687,
+    "binary": {
+      "true_positive": 1434,
+      "true_negative": 1506,
+      "false_positive": 1098,
+      "false_negative": 312,
+      "fpr": 0.4216589861751152,
+      "fnr": 0.17869415807560138,
+      "recall": 0.8213058419243986,
+      "precision": 0.566350710900474,
+      "f1": 0.6704067321178121,
+      "auroc": 0.8106461906345511,
+      "fpr_ci95": [
+        0.40282093790394846,
+        0.4407278335829103
+      ],
+      "recall_ci95": [
+        0.8026369531979024,
+        0.8385639935188202
+      ]
+    },
+    "false_discovery_rate": 0.43364928909952605,
+    "mixed": {
+      "documents": 2665,
+      "flagged": 1576
+    },
+    "by_domain": {
+      "article": {
+        "human": 341,
+        "ai": 203,
+        "false_positive": 177,
+        "false_negative": 30,
+        "fpr": 0.5190615835777126,
+        "fnr": 0.1477832512315271
+      },
+      "factual": {
+        "human": 335,
+        "ai": 185,
+        "false_positive": 78,
+        "false_negative": 50,
+        "fpr": 0.23283582089552238,
+        "fnr": 0.2702702702702703
+      },
+      "news": {
+        "human": 343,
+        "ai": 147,
+        "false_positive": 200,
+        "false_negative": 17,
+        "fpr": 0.5830903790087464,
+        "fnr": 0.11564625850340136
+      },
+      "paper_abstract": {
+        "human": 283,
+        "ai": 250,
+        "false_positive": 94,
+        "false_negative": 52,
+        "fpr": 0.3321554770318021,
+        "fnr": 0.208
+      },
+      "poetry": {
+        "human": 288,
+        "ai": 135,
+        "false_positive": 140,
+        "false_negative": 5,
+        "fpr": 0.4861111111111111,
+        "fnr": 0.037037037037037035
+      },
+      "question": {
+        "human": 308,
+        "ai": 220,
+        "false_positive": 122,
+        "false_negative": 34,
+        "fpr": 0.3961038961038961,
+        "fnr": 0.15454545454545454
+      },
+      "review": {
+        "human": 216,
+        "ai": 239,
+        "false_positive": 39,
+        "false_negative": 68,
+        "fpr": 0.18055555555555555,
+        "fnr": 0.28451882845188287
+      },
+      "short_form": {
+        "human": 170,
+        "ai": 176,
+        "false_positive": 124,
+        "false_negative": 25,
+        "fpr": 0.7294117647058823,
+        "fnr": 0.14204545454545456
+      },
+      "story": {
+        "human": 320,
+        "ai": 191,
+        "false_positive": 124,
+        "false_negative": 31,
+        "fpr": 0.3875,
+        "fnr": 0.16230366492146597
+      }
+    },
+    "by_words": {
+      "150+": {
+        "human": 1303,
+        "ai": 796,
+        "false_positive": 234,
+        "false_negative": 156,
+        "fpr": 0.17958557175748274,
+        "fnr": 0.19597989949748743
+      },
+      "50\u2013149": {
+        "human": 600,
+        "ai": 579,
+        "false_positive": 309,
+        "false_negative": 102,
+        "fpr": 0.515,
+        "fnr": 0.17616580310880828
+      },
+      "<50": {
+        "human": 701,
+        "ai": 371,
+        "false_positive": 555,
+        "false_negative": 54,
+        "fpr": 0.7917261055634808,
+        "fnr": 0.14555256064690028
+      }
+    },
+    "model_bytes": 151355980
+  },
+  "chrome": {
+    "p50_ms": 1.3,
+    "p95_ms": 2.6,
+    "heap_min_bytes": 18081148,
+    "heap_max_bytes": 22833020
+  }
+}

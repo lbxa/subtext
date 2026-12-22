@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Subtext · Overlay preview</title>
+    <link rel="stylesheet" href="preview.css">
+    <script defer src="dist/preview.js"></script>
+  </head>
+  <body>
+    <header class="preview">
+      <div class="caption">
+        <strong>Overlay preview</strong>
+        <span>Simulated predictions</span>
+      </div>
+      <fieldset class="themes">
+        <legend class="visually-hidden">Preview theme</legend>
+        <label><input type="radio" name="theme" value="paper" checked><span>Paper</span></label>
+        <label><input type="radio" name="theme" value="night"><span>Night</span></label>
+        <label><input type="radio" name="theme" value="ink"><span>Ink</span></label>
+      </fieldset>
+    </header>
+
+    <main>
+      <aside class="popup" aria-label="Subtext extension">
+        <div class="brand">
+          <strong>Subtext</strong>
+          <span><svg id="lock" aria-hidden="true" viewBox="0 0 24 24" fill="none"></svg>On device</span>
+        </div>
+        <button type="button" role="switch" aria-label="Automatic analysis" aria-checked="true" id="power">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"></svg>
+        </button>
+        <p class="status" role="status"></p>
+        <fieldset class="modes">
+          <legend>Analysis mode</legend>
+          <label><input type="radio" name="mode" value="fine"><span>Fine<small>Tokens</small></span></label>
+          <label><input type="radio" name="mode" value="medium" checked><span>Medium<small>Sentences</small></span></label>
+          <label><input type="radio" name="mode" value="coarse"><span>Coarse<small>Paragraphs</small></span></label>
+        </fieldset>
+      </aside>
+
+      <article aria-labelledby="headline">
+        <header>
+          <div class="section">Field notes <span>07</span></div>
+          <h1 id="headline">The last ferry <i>home</i></h1>
+          <div class="byline">By Nora Bell <span>October 8, 2026</span></div>
+        </header>
+
+        <p>The man at the ticket window knows me well enough to ask about the dog. On Thursdays he saves me the seat with the broken latch, the one by the window that still opens.</p>
+
+        <figure data-family="claude">
+          <figcaption hidden>Claude<small>Anthropic</small></figcaption>
+          <p>We leave at nine. <span data-sentence>The city <span data-tokens>comes apart in the water</span>, each lit window trailing <span data-tokens>its own thin line of gold.</span></span> I lean out to see which lights belong to our street.</p>
+        </figure>
+
+        <figure data-family="gpt">
+          <figcaption hidden>GPT<small>OpenAI</small></figcaption>
+          <p data-paragraph><span data-sentence>For <span data-tokens>most of the crossing</span> the two shores look <span data-tokens>equally far away.</span></span> <span data-sentence>It’s <span data-tokens>the only part of the day</span> when nobody expects me <span data-tokens>to be anywhere else.</span></span></p>
+        </figure>
+
+        <p>There are six of us tonight, seven if you count the bicycle. Someone has left a bag of warm bread on the seat beside me.</p>
+
+        <figure data-family="gemini">
+          <figcaption hidden>Gemini<small>Google</small></figcaption>
+          <p data-paragraph><span data-sentence>As the ferry <span data-tokens>turns into the harbor</span>, the sound of the engine <span data-tokens>drops an octave.</span></span> The benches stop shaking.</p>
+        </figure>
+
+        <figure data-family="unknown">
+          <figcaption hidden>Likely AI<small>Model unknown</small></figcaption>
+          <p><span data-sentence>Along the pier, <span data-tokens>a row of gulls lifts off</span> in perfect sequence.</span> Then I see the dog. He’s on the wrong side of the gate again.</p>
+        </figure>
+      </article>
+    </main>
+    <noscript>Enable JavaScript to try the sample overlays.</noscript>
+  </body>
+</html>

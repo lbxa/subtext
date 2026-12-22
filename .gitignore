@@ -1,0 +1,28 @@
+/scratch/
+/.tools/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local environments and build outputs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local source snapshots, datasets, runs and model bundles
+/data/
+/artifacts/
+/runs/
+*.sqlite*
+*.parquet
+*.onnx
+*.safetensors
+*.pt

@@ -1,0 +1,4 @@
+interface:
+  display_name: "No Superfluous Handrolling"
+  short_description: "Reuse O packages and maintained tools"
+  default_prompt: "Use $no-superfluous-handrolling to check O's existing packages, generated contracts, and maintained dependencies before adding custom code."

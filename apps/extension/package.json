@@ -1,0 +1,22 @@
+{
+  "name": "@subtext/extension",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/background.ts src/content.ts --target browser --format iife --outdir dist && cp manifest.json dist/",
+    "build:candidate": "bun build candidate/content.ts candidate/worker.ts candidate/popup.ts --target browser --format iife --outdir candidate/dist && cp candidate/manifest.json candidate/popup.html candidate/popup.css candidate/dist/",
+    "test:candidate": "PLAYWRIGHT_BROWSERS_PATH=0 bun candidate/browser/verify.ts",
+    "design": "bun build design/preview.ts --target browser --format iife --outdir design/dist",
+    "test:design": "bun run design && PLAYWRIGHT_BROWSERS_PATH=0 bun browser/verify-design.ts",
+    "bench:overlays": "PLAYWRIGHT_BROWSERS_PATH=0 bun browser/measure-overlays.ts",
+    "browser:install": "PLAYWRIGHT_BROWSERS_PATH=0 playwright-core install chromium --no-shell",
+    "test:browser": "bun run build && PLAYWRIGHT_BROWSERS_PATH=0 bun browser/verify.ts"
+  },
+  "devDependencies": {
+    "@hugeicons/core-free-icons": "4.5.1",
+    "@types/bun": "1.5.0",
+    "@types/chrome": "0.3.10",
+    "chrome-devtools-mcp": "1.17.0",
+    "playwright-core": "1.66.1"
+  }
+}
